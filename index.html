@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#130d0a" />
+  <meta name="description" content="A little coffee invitation for Sani." />
+  <title>Two Cups, One Story — for Sani</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="vendor/three.min.js"></script>
+  <script defer src="vendor/gsap.min.js"></script>
+  <script defer src="vendor/ScrollTrigger.min.js"></script>
+  <script defer src="vendor/lenis.min.js"></script>
+  <script defer src="script.js"></script>
+  <script defer src="universe.js"></script>
+</head>
+<body>
+  <canvas class="universe" id="universe" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span id="progressBar"></span></div>
+  <header class="topbar">
+    <a class="wordmark" href="#top" aria-label="Two Cups, One Story home">TWO CUPS<span>®</span></a>
+    <div class="topbar-note">A LITTLE INVITATION · 01/01</div>
+    <a class="sound-toggle" id="soundToggle" href="#sound" aria-label="Toggle ambient sound"><span class="sound-dot"></span><span id="soundLabel">SOUND OFF</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero intro-section">
+      <div class="hero-copy">
+        <p class="eyebrow reveal">A SMALL THOUGHT, BREWED FOR YOU</p>
+        <h1 class="hero-title reveal">Sani,<br><em>coffee?</em></h1>
+        <p class="hero-sub reveal">I would love to invite you for a coffee.<br class="desktop-only"> Just you and me, sharing a warm drink and a good conversation.</p>
+        <a class="text-link reveal" href="#the-pour">SCROLL TO POUR <span>↓</span></a>
+      </div>
+      <div class="hero-visual" data-depth=".06" aria-hidden="true">
+        <svg viewBox="0 0 360 320" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <ellipse cx="180" cy="266" rx="104" ry="15"/><ellipse cx="180" cy="262" rx="78" ry="9" opacity=".55"/>
+          <path d="M104 164h152v34c0 44-34 70-76 70s-76-26-76-70z"/><ellipse cx="180" cy="164" rx="76" ry="12"/>
+          <ellipse cx="180" cy="166" rx="62" ry="8" class="cup-coffee"/>
+          <path d="M256 180c40-6 44 46-4 54"/>
+          <path class="steam" d="M150 128c-12-16 12-28 0-46s10-28 2-44"/><path class="steam s2" d="M180 124c-12-18 12-30 0-50s10-30 2-48"/><path class="steam s3" d="M210 128c-12-16 12-28 0-46s10-28 2-44"/>
+        </svg>
+      </div>
+      <div class="hero-stamp" data-depth="-.12" aria-hidden="true"><span>FRESHLY</span><b>BREWED</b><span>WITH A LITTLE COURAGE</span></div>
+      <div class="hero-bottom"><span>EST. THIS VERY MOMENT</span><span>SCROLL TO BEGIN ↓</span></div>
+    </section>
+
+    <section class="pour-story" id="the-pour" aria-label="A coffee cup becomes two">
+      <div class="scene-pin">
+        <div class="scene-heading scene-copy scene-copy-one">
+          <p class="eyebrow">CHAPTER 01 — THE IDEA</p>
+          <h2>It starts<br>with <em>one.</em></h2>
+          <p>One little thought.<br>One cup of coffee.</p>
+        </div>
+        <div class="scene-heading scene-copy scene-copy-two">
+          <p class="eyebrow">CHAPTER 02 — THE POUR</p>
+          <h2>A little warmth<br>to <em>share.</em></h2>
+          <p>Because coffee somehow<br>tastes better together.</p>
+        </div>
+        <div class="scene-heading scene-copy scene-copy-three">
+          <p class="eyebrow">CHAPTER 03 — TWO CUPS</p>
+          <h2>One for you.<br><em>One for me.</em></h2>
+          <p>And absolutely no rush<br>to finish the conversation.</p>
+        </div>
+        <div class="three-wrap" id="threeWrap">
+          <canvas id="coffeeCanvas" aria-label="A three-dimensional coffee cup animation"></canvas>
+          <div class="canvas-fallback" id="canvasFallback">☕</div>
+          <div class="scene-caption"><span>01 / 03</span><span>MADE TO BE SHARED</span></div>
+        </div>
+        <div class="scroll-meter"><span>KEEP SCROLLING</span><i></i></div>
+      </div>
+    </section>
+
+    <section class="manifesto section-pad">
+      <div class="manifesto-side">
+        <div class="manifesto-number reveal">02 <span>/ A LITTLE THOUGHT</span></div>
+        <svg class="manifesto-art" viewBox="0 0 360 320" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <ellipse cx="108" cy="268" rx="82" ry="12"/><ellipse cx="252" cy="268" rx="82" ry="12"/>
+          <path d="M58 172h100v26c0 38-22 62-50 62s-50-24-50-62z"/><ellipse cx="108" cy="172" rx="50" ry="9"/><path d="M58 186c-26-4-30 36 4 42"/>
+          <path d="M202 172h100v26c0 38-22 62-50 62s-50-24-50-62z"/><ellipse cx="252" cy="172" rx="50" ry="9"/><path d="M302 186c26-4 30 36-4 42"/>
+          <path class="steam" d="M98 152c-10-14 10-24 0-40s8-24 4-38"/><path class="steam s2" d="M262 152c-10-14 10-24 0-40s8-24 4-38"/>
+          <path class="heart" d="M180 96C150 74 150 46 168 44c8-1 12 6 12 10 0-4 4-11 12-10 18 2 18 30-12 52z" fill="currentColor" stroke="none"/>
+        </svg>
+      </div>
+      <div class="manifesto-content">
+        <p class="eyebrow reveal">NO GRAND GESTURE. JUST A GOOD CUP.</p>
+        <h2 class="manifesto-title reveal">I’m not asking for anything complicated.<br>No big plan or fancy occasion.<br><em>Just a coffee with me.</em></h2>
+        <p class="manifesto-body reveal">Sani, this is me personally inviting you to sit down for a coffee with me. We can talk, laugh, or simply enjoy a relaxed moment. I would really like that.</p>
+      </div>
+      <div class="bean-orbit" data-depth="-.1" aria-hidden="true"><span>✳</span><b>GOOD THINGS<br>TAKE TIME</b></div>
+    </section>
+
+    <section class="details-section section-pad">
+      <div class="details-top reveal"><p class="eyebrow">CHAPTER 04 — THE PLAN</p><span>AN OPEN INVITATION</span></div>
+      <div class="details-grid">
+        <div class="details-title reveal"><h2>My little<br><em>invitation.</em></h2><p>I’d love to take you out for a coffee.</p></div>
+        <div class="invitation-card reveal">
+          <div class="card-top"><span>THE COFFEE INVITATION</span><span>№ 001</span></div>
+          <div class="card-icon" aria-hidden="true">☕</div>
+          <p class="card-kicker">DEAR SANI,</p>
+          <h3>Sani, will you have<br>a coffee with me?</h3>
+          <p class="card-description">I’m inviting you to meet me for coffee. No pressure at all — just a relaxed catch-up and a chance to spend a little time together.</p>
+          <div class="card-rule"></div>
+          <div class="card-meta"><span>WHEN</span><b>Whenever you're free</b></div>
+          <div class="card-meta"><span>WHERE</span><b>Somewhere cozy, your choice</b></div>
+          <div class="card-meta"><span>WHO'S INVITED</span><b>You. And me, if you'll have me.</b></div>
+          <div class="card-footer"><span>MADE WITH A LITTLE COURAGE</span><span>F.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-section section-pad" id="answer">
+      <div class="final-orbit" data-depth=".08" aria-hidden="true"><span>✳</span><span>✳</span><span>✳</span></div>
+      <p class="eyebrow reveal">MY INVITATION TO YOU, SANI</p>
+      <h2 class="final-title reveal">Would you<br>join me for <em>coffee?</em></h2>
+      <p class="final-copy reveal">I’m asking you, Sani: would you like to meet me for a coffee? You can choose the day and the place.</p>
+      <div class="answer-actions reveal">
+        <button class="button button-primary" id="yesButton">Yes, let’s have coffee <span>↗</span></button>
+        <button class="button button-quiet" id="maybeButton">Maybe another time</button>
+      </div>
+      <p class="response-note" id="responseNote" aria-live="polite">No pressure at all. Your answer, whenever you're ready. ♡</p>
+      <div class="bloom" id="bloom" aria-hidden="true">
+        <svg viewBox="0 0 200 200" role="presentation" focusable="false">
+          <defs>
+            <radialGradient id="petalGrad" cx="50%" cy="85%" r="90%"><stop offset="0" stop-color="#c49363"/><stop offset="1" stop-color="#e8998a"/></radialGradient>
+            <radialGradient id="petalInner" cx="50%" cy="85%" r="90%"><stop offset="0" stop-color="#f6e8d6"/><stop offset="1" stop-color="#e8b88a"/></radialGradient>
+          </defs>
+          <g class="petals-outer">
+            <ellipse class="petal" style="--i:0" cx="100" cy="56" rx="16" ry="42"/><ellipse class="petal" style="--i:1" cx="100" cy="56" rx="16" ry="42"/>
+            <ellipse class="petal" style="--i:2" cx="100" cy="56" rx="16" ry="42"/><ellipse class="petal" style="--i:3" cx="100" cy="56" rx="16" ry="42"/>
+            <ellipse class="petal" style="--i:4" cx="100" cy="56" rx="16" ry="42"/><ellipse class="petal" style="--i:5" cx="100" cy="56" rx="16" ry="42"/>
+            <ellipse class="petal" style="--i:6" cx="100" cy="56" rx="16" ry="42"/><ellipse class="petal" style="--i:7" cx="100" cy="56" rx="16" ry="42"/>
+          </g>
+          <g class="petals-inner">
+            <ellipse class="petal inner" style="--i:0.5" cx="100" cy="70" rx="11" ry="27"/><ellipse class="petal inner" style="--i:1.5" cx="100" cy="70" rx="11" ry="27"/>
+            <ellipse class="petal inner" style="--i:2.5" cx="100" cy="70" rx="11" ry="27"/><ellipse class="petal inner" style="--i:3.5" cx="100" cy="70" rx="11" ry="27"/>
+            <ellipse class="petal inner" style="--i:4.5" cx="100" cy="70" rx="11" ry="27"/><ellipse class="petal inner" style="--i:5.5" cx="100" cy="70" rx="11" ry="27"/>
+            <ellipse class="petal inner" style="--i:6.5" cx="100" cy="70" rx="11" ry="27"/><ellipse class="petal inner" style="--i:7.5" cx="100" cy="70" rx="11" ry="27"/>
+          </g>
+          <circle class="bloom-core" cx="100" cy="100" r="9"/>
+        </svg>
+      </div>
+      <div class="signature">Fahad <span>— with a little courage</span></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="wordmark" href="#top">TWO CUPS<span>®</span></a><p>A COFFEE INVITATION FROM FAHAD TO SANI.</p><a href="#top" class="back-top">BACK TO TOP ↑</a></footer>
+  <div class="star-message" id="starMessage" aria-hidden="true"></div>
+  <a class="to-top" id="toTop" href="#top" aria-label="Back to top">↑</a>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
